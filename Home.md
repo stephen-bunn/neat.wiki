@@ -1,1 +1,1 @@
-Welcome to the **neat ** wiki!
+Welcome to the **neat** wiki!
