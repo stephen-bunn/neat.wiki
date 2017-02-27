@@ -15,6 +15,6 @@ So yes, yes, data is all great and everything for people who understand it and f
 
 Right now, the Renewable Energy Initiative is pouring in $10,000 from our $150,000 budget to (unnamed company) to create a dashboard for us with all of these pretty charts and nice data to download. On top of the money, which could be used towards any number of wonderful sustainable projects on campus that might not get funded otherwise, (unnamed company) is not providing what we would like for them to be providing. We don't have all of the options we would like to see in our website:
 * Thing One
-..*Mayhaps a bit of explanation
+...Mayhaps a bit of explanation
 * Thing Two
 * Thing Three
