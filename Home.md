@@ -14,8 +14,7 @@ Like, what is the point of having all of these systems if we can't bring them do
 So yes, yes, data is all great and everything for people who understand it and fill out reports all day and can really easily make sense of it and all that, but we want to bring the data down to a conversational level. We want to be able to pull up our handy dandy chart of the Broyhill Wind Turbine to show people at fancy galas who ask how Appalachian State is doing that we are innovative and sustainable and awesome. But also to show students who are curious why there are shiny surfaces in the shape of a mountain up in the Raley traffic circle or to students who are genuinely interested in renewable energy systems and how they work. We want to be able to have a simple little diagram of what is happening RIGHT NOW, as we speak, in all of our renewable energy systems on campus. (Isn't Appalachian awesome?)
 
 Right now, the Renewable Energy Initiative is pouring in $10,000 from our $150,000 budget to (unnamed company) to create a dashboard for us with all of these pretty charts and nice data to download. On top of the money, which could be used towards any number of wonderful sustainable projects on campus that might not get funded otherwise, (unnamed company) is not providing what we would like for them to be providing. We don't have all of the options we would like to see in our website:
-1. 
-2. 
-3.
-4.
-5.
+* Thing One
+... *Mayhaps a bit of explanation
+* Thing Two
+* Thing Three
