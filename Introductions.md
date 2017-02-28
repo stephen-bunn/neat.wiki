@@ -1,6 +1,8 @@
-# Who We Are (Creepy?)
-
-We'll get back to this.
+# Who We Are
+- Sierra Milosh <SierraMilosh> (miloshsr1@appstate.edu)
+- Stephen Bunn <ritashugisha> (ritashugisha@gmail.com)
+- Nathan Davis <Kanthalon> (davisna1@appstate.edu)
+- James Ward <thehunte199> (wardja2@appstate.edu)
 
 # Why We're Doing This Project
 The Renewable Energy Initiative at Appalachian State University gets a $5, self-imposed fee from each student per semester to put towards renewable energy systems on campus. Recently *(how long ago?)*, the REI passed a *(referendum?)* that required each new project proposal include in the plan and budget a data monitoring system. 
