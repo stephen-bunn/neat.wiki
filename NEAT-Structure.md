@@ -49,23 +49,23 @@ This object specifies the `to_dict` method which compresses the useful object in
 
 ```json
 {
-  name: "primary.key"
-  device_name: "human readable non-unique"
-  type: "DEVICE_TYPE"
-  timestamp: 0123456789,
-  coord: {
-    lon: 123.456789
-    lat: -123.456789
+  "name": "primary.key"
+  "device_name": "human readable non-unique"
+  "type": "DEVICE_TYPE"
+  "timestamp": 0123456789,
+  "coord": {
+    "lon": 123.456789
+    "lat": -123.456789
   },
-  data: [{
-    name: "unreliable-name",
-    value: 12.3456789,
-    units: "PINT_UNIT"
+  "data": [{
+    "name": "unreliable-name",
+    "value": 12.3456789,
+    "units": "PINT_UNIT"
   }],
-  parsed: [{
-    name: "reliable-name",
-    value: 12.3456789,
-    unit: "PINT_UNIT"
+  "parsed": [{
+    "name": "reliable-name",
+    "value": 12.3456789,
+    "unit": "PINT_UNIT"
   }]
 }
 ```
