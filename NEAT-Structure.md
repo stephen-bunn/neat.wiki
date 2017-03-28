@@ -96,13 +96,13 @@ engine = neat.Engine({
 The engine's logic flow works as the following:
 
 1. Schedulers are started as their own child processes of the engine
-2. A scheduler communicates over it's signal when it's  requester should run
-3. Engine intercepts the scheduleder's signal with the  `on_scheduled` method
+2. A scheduler communicates over its signal when its requester should run
+3. Engine intercepts the scheduler's signal with the `on_scheduled` method
 4. Engine determines what requester should run and calls the `request` method
-5. A requester communicates over it's signal when it receives  data
+5. A requester communicates over its signal when it receives  data
 6. Engine intercepts the requester's signal with the `on_data` method
 7. Engine determines which translator is _capable_ of translating the received data and calls the `translate` method 
-8. A translator communicates over it's signal when the `Record` model has been built successfully
+8. A translator communicates over its signal when the `Record` model has been built successfully
 9. Engine intercepts the translator's signal with the `on_record` method
 10. Engine throws the record into each of the valid pipes via the `accept` method
 11. Pipes handle any necessary storage logic
@@ -110,7 +110,7 @@ The engine's logic flow works as the following:
 ## Schedulers
 
 The purpose of a scheduler is to provide a way of telling the engine when a requester should be called.
-Because these schedulers must with their own specific time-frames they are subclasses of `AbstractScheduler` which itself is a subclass of `multiprocessing.Process` allowing these schedulers to be run as children processes of the process containing neat's engine.
+Because these schedulers must execute with their own specific time-frames they are subclasses of `AbstractScheduler` which itself is a subclass of `multiprocessing.Process` allowing these schedulers to be run as children processes of the process containing neat's engine.
 The  `AbstractScheduler`  provides an anonymous blinker signal attribute and requires that concrete classes implement a `run` method which starts (most likely) an infinite loop of request scheduling logic.
 
 Although new schedulers may need to take into account device specific refresh rates or communication rules, most of the time the best option is to use the already provided `SimpleDelayScheduler` from `scheduler/simple.py` which employs a delay by sleeping the process for a specified second delay.
@@ -132,10 +132,10 @@ The purpose of a requester is to ensure that some device's state is retrieved an
 As opposed to schedulers, requesters are not their own spawned processes, instead they run alongside the engine when triggered from the `on_scheduled` method.
 
 Concrete requesters must extend from `AbstractRequester` which also provides an abstract blinker signal and requires that the requester implements a method `request` which sends some request to a device for current status.
-In order to keep blocking to a minimum, utilizing the [requests](http://docs.python-requests.org/en/master/) module and specifying request hooks to be most optimal in not blocking engine execution.
+In order to keep blocking to a minimum, requesters utilize the [requests](http://docs.python-requests.org/en/master/) module and specify request hooks to be most optimal in not blocking engine execution.
 Once the data has been retrieved the requester instance as well as the retrieved data and any additional named parameters to the requester's initialization is sent back over the requesters signal which can then be caught by the engine.
 These additional parameters are typically `Record` fields that need to be user-specified due to the device not containing that information.
-An example of this is typically the longitude and latitude of the device since many device do not keep track of that information.
+An example of this is typically the longitude and latitude of the device since many devices do not keep track of that information.
 
 Take the following requester initialization for example:
 
@@ -176,4 +176,4 @@ The purpose of a pipe is to provide any and all logic for handling the storage c
 The provided concrete pipe is a `RethinkDBPipe` which places records into a [rethinkdb](https://www.rethinkdb.com/) database as they come in.
 
 Valid pipes must extend from `AbstractPipe` which provides an anonymous blinker signal and requires that the pipe have an `accept` method which accepts a single `Record` object.
-Once a record has be successfully committed to wherever it needs to be, the pipe must send itself and the record over the provided signal where the engine can intercept the signal on the `on_complete` method.
+Once a record has been successfully committed to wherever it needs to be, the pipe must send itself and the record over the provided signal where the engine can intercept the signal in the `on_complete` method.
