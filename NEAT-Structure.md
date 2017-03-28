@@ -1,5 +1,3 @@
-# NEAT Structure
-
 The NEAT project features the main communication engine as well as several _appendages_ including mainly **schedulers**, **requesters**, **translators**, and **pipes**. A simple communication visualization is shown in the figure below.
 
 ![NEAT Architecture](img/neat_architecture.png)
