@@ -20,7 +20,7 @@ But primarily, the goal of the REI is to get students involved with renewable en
 ----------------------------------------------------------------------------------------------------------------------------
 
 Currently, the Renewable Energy Initiative is pouring in $10,000 from our $150,000 budget to (unnamed company) to create a dashboard that displays the data from our systems on campus in understandable graphs. The REI is unsatisfied with the current company, as:
-* Data is not technically live (it uploads every 15 minutes).
+* Data is not technically live (it uploads via FTP every 15 minutes).
 * The graphs are not very customizable -- The user cannot go in and add whichever features they please to any graph -- They instead have to set up a call with (unnamed company) to try to get those features added, and (unnamed company) does not always know how to add the desired features.
 * The REI has to create virtual meters because the (unnamed company) does not support certain devices -- The REI had to consolidate all of the information into one big table with all of the desired devices and units.
 
