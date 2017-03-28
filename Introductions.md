@@ -8,8 +8,11 @@
 The Renewable Energy Initiative at Appalachian State University gets a $5, self-imposed fee from each student per semester to put towards renewable energy systems on campus. Recently, the REI passed a referendum that required each new project proposal include in the plan and budget a data monitoring system. 
 
 Over the past few years, the REI has been putting a lot more time, effort, and money into monitoring all of the renewable energy systems on campus, including PV (photovoltaic or solar) systems, solar thermal systems, and a wind turbine (previously the largest turbine in North Carolina, to boot). We want to be able to track data on each system for several reasons:
+
 (a) *So that we can see when a system isn't running properly and begin to address the problem.* The monitoring systems track anywhere between 10 and 50 points of data per device, so the ability to see both live and historical data allows for a more comprehensive analysis of what might be going wrong within the system.
+
 (b) *So that we can use the data to tell a story to people.* We want our students to be involved with sustainability on campus, so using real numbers to tell a story about our renewable energy systems on campus (that their student funds have paid for) is on the top of our priority list. We would like to be able to talk about how much energy each system is producing, and how that energy production ranks among the other renewable energy systems on campus. 
+
 (c) *So that we have easily accessible data to be used for reports.* Appalachian's commitment to sustainability is ranked among hundreds of other universities in the country through massive reports like the STARS report and the Greenhouse Gas Inventory. We would like to be able to go in and easily access data to fill in these comprehensive reports.
 
 But primarily, the goal of the REI is to get students involved with renewable energy that they are funding on campus. We want to have clean, historical, and live data to bring it down a level and talk to students about what is happening on their campus.
