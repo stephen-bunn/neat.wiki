@@ -70,8 +70,9 @@ This object specifies the `to_dict` method which compresses the useful object in
 }
 ```
 
-The object format this record utilizes is that of the main `Record` object containing lists of `RecordPoint` in the `data` and `parsed` fields.
-It's easy to see that the record point stores information about a data point such as the name, value, and a understandable unit expression from the [pint](https://pint.readthedocs.io/en/0.7.2/) module's vanilla unit registry.
+This top-level json object is built from the `Record` object in `models/record.py`.
+The shorter json objects in the data and parsed fields are built from the `RecordPoint` object also in `models/record.py`.
+It's easy to see that the record point stores information about a data point such as the name, value, and an understandable unit expression from the [pint](https://pint.readthedocs.io/en/0.7.2/) module's vanilla unit registry.
 
 ## Engine
 
