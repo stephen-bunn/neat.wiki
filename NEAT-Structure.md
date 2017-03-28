@@ -88,7 +88,7 @@ Note in the following intialization example that a single `SimpleDelayScheduler`
 import neat
 engine = neat.Engine({
     neat.scheduler.SimpleDelayScheduler(...):
-    neat.requseter.ObviusRequester(...)
+    neat.requester.ObviusRequester(...)
 }, pipes=[neat.pipe.RethinkDBPipe(...)])
 
 ```
