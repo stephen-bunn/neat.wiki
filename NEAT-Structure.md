@@ -1,6 +1,6 @@
 The NEAT project features the main communication engine as well as several _appendages_ including mainly **schedulers**, **requesters**, **translators**, and **pipes**. A simple communication visualization is shown in the figure below.
 
-![NEAT Architecture](img/neat_architecture.png)
+![NEAT Structure](http://i.imgur.com/npRkGIC.png)
 
 These so called appendages are described within submodules of the main `neat` module as generalized in the following file structure.
 As you can see, the following folder structure allows for separated logic in each of the submodules while keeping connection and communication logic within the engine.
